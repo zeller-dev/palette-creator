@@ -1,0 +1,14 @@
+{
+  "name": "palette-creator",
+  "version": "0.0.1",
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "build": "mz b",
+    "start": "npx mz b && npx serve dist/"
+  },
+  "devDependencies": {
+    "minimaz-cli": "latest",
+    "serve": "latest"
+  }
+}
